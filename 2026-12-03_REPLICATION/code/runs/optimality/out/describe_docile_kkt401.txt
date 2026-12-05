@@ -1,0 +1,12 @@
+out/h2_docile_eta0_fd_ZY_n401_k1_rbnone_Z-2_0.5_Y-2_2.5_aa_kkt.npz
+episodes with c at zero/subsistence (start, end, k start, k end, tax min, tax max):
+   122.8-132.8  k 0.297->0.444  tax 38.3%..57.2%
+   253.8-262.2  k 0.314->0.441  tax 39.7%..54.9%
+   383.5-392.0  k 0.314->0.441  tax 39.1%..54.9%
+   513.2-521.8  k 0.314->0.441  tax 39.7%..54.9%
+peaks of k above k*:  [(np.float64(41.0), np.float64(1.418)), (np.float64(196.0), np.float64(1.25)), (np.float64(325.5), np.float64(1.25)), (np.float64(455.2), np.float64(1.251)), (np.float64(585.0), np.float64(1.25))]
+tax: max 285.0%, min -76.1%; share of time with tax > 100%: 0.041
+  t    0 k 1.000 c 0.825 tax    -75.0%
+  t    1 k 1.036 c 0.883 tax    -74.3%
+  t    2 k 1.069 c 0.935 tax    -67.7%
+  t    5 k 1.152 c 1.060 tax    -59.0%

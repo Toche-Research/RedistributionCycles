@@ -1,0 +1,8 @@
+0.5 0 0.3 1.9099 file:code/runs/bias_labour/out/pts/31e498cecf80_path.npz
+0.5 1 0.3 1.761 file:code/runs/bias_labour/out/pts/2a9777fc7686_path.npz
+0.5 5 0.3 1.6537 file:code/runs/bias_labour/out/pts/cea2dc49793f_path.npz
+0.75 0 0.3 1.4298 file:code/runs/bias_labour/out/pts/5f06735e0a44_path.npz
+0.75 1 0.3 1.3733 file:code/runs/bias_labour/out/pts/d64bf2f0e8fe_path.npz
+0.75 5 0.3 1.3332 file:code/runs/bias_labour/out/pts/e2308035c19d_path.npz
+0.5 0 0.5 1.892 file:code/runs/bias_labour/out/pts/094b916fb0f7_path.npz
+0.5 1 0.5 1.67 file:code/runs/bias_labour/out/pts/579a532c56a3_path.npz

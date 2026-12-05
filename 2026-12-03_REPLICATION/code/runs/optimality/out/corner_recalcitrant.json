@@ -1,0 +1,62 @@
+[
+ {
+  "eta": 0.0,
+  "k_over_kstar": 1.0,
+  "hours": 1.0,
+  "cL_over_cLstar": 1.2142857142857144,
+  "rb_over_rho": 0.5,
+  "tax": 0.5,
+  "decay_rate_c_minus_cbar": 0.05333333333333334,
+  "capitalists_TVC_rate": -0.02,
+  "W_rest_at_corner_from_k_c": 7.713307877366909,
+  "W_rest_at_xstar": 8.002264659200112
+ },
+ {
+  "eta": 0.3464114464563821,
+  "k_over_kstar": 0.9533964896005763,
+  "hours": 0.9533964896005764,
+  "cL_over_cLstar": 1.1477092708579666,
+  "rb_over_rho": 0.5244407814103386,
+  "tax": 0.47555921858966144,
+  "decay_rate_c_minus_cbar": 0.05072631664956389,
+  "capitalists_TVC_rate": -0.020977631256413543,
+  "W_rest_at_corner_from_k_c": 0.9604734563616809,
+  "W_rest_at_xstar": 1.5701400778156147
+ },
+ {
+  "eta": 0.5478187991745344,
+  "k_over_kstar": 0.9375083754024621,
+  "hours": 0.9375083754024622,
+  "cL_over_cLstar": 1.1250119648606605,
+  "rb_over_rho": 0.5333285687024987,
+  "tax": 0.4666714312975013,
+  "decay_rate_c_minus_cbar": 0.049778286005066806,
+  "capitalists_TVC_rate": -0.02133314274809995,
+  "W_rest_at_corner_from_k_c": -1.569270292201276,
+  "W_rest_at_xstar": -0.8459738986125185
+ },
+ {
+  "eta": 1.0,
+  "k_over_kstar": 0.9150148808205695,
+  "hours": 0.9150148808205695,
+  "cL_over_cLstar": 1.0928784011722423,
+  "rb_over_rho": 0.5464392005861246,
+  "tax": 0.4535607994138754,
+  "decay_rate_c_minus_cbar": 0.04837981860414672,
+  "capitalists_TVC_rate": -0.021857568023444983,
+  "W_rest_at_corner_from_k_c": -5.385871619021177,
+  "W_rest_at_xstar": -4.4977353407998875
+ },
+ {
+  "eta": 2.0,
+  "k_over_kstar": 0.8914110245301541,
+  "hours": 0.8914110245301541,
+  "cL_over_cLstar": 1.0591586064716487,
+  "rb_over_rho": 0.5609084768314825,
+  "tax": 0.4390915231685175,
+  "decay_rate_c_minus_cbar": 0.0468364291379752,
+  "capitalists_TVC_rate": -0.0224363390732593,
+  "W_rest_at_corner_from_k_c": -9.730752660556124,
+  "W_rest_at_xstar": -8.664402007466553
+ }
+]
