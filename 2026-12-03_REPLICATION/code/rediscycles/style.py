@@ -1,12 +1,10 @@
-"""Common matplotlib style for the figures of the DynamicPlans papers.
+"""Common matplotlib style for the figures.
 
 Colour. All text is black and grey is for furniture only, so that nothing a reader must read is
 set in grey. INK carries text and data, INK2 the axis frame, reference lines and streamlines, and
 GRID the grid. BLUE, ORANGE and AQUA are the three categorical slots, and a colour means the same
-thing in every figure of a paper.
-
-A paper that needs a colour outside this set defines it in its own copy, beside this palette, with
-a comment saying what it is for.
+thing in every figure. Colours outside this set are defined at the end of the file, each with a
+comment saying what it is for.
 """
 import os
 import sys
@@ -33,9 +31,9 @@ import matplotlib.pyplot as plt
 # the labels to LaTeX removes all three problems at once and makes the figures inherit whatever
 # the document sets, so a later change of font needs no change here.
 #
-# pdflatex rather than lualatex: the papers load no font package, so both engines give Computer
+# pdflatex rather than lualatex: the document loads no font package, so both engines give Computer
 # Modern and the result is identical, while pdflatex needs no luaotfload and therefore runs on any
-# machine a replicator might use. Change this one line if the papers ever move to a Unicode font.
+# machine a replicator might use. Change this one line if the document moves to a Unicode font.
 TEXSYSTEM = 'pdflatex'
 
 # The size scale. One number sets everything, and the ratios between the sizes are fixed here rather
@@ -94,8 +92,7 @@ def setup(**overrides):
     marks, so they are set to INK rather than to a grey: a grey there is the usual cause of axis
     numbers that look washed out. `axes.titlecolor` is set for the same reason.
 
-    Keyword arguments are passed through to rcParams, for a paper that needs one setting changed
-    without diverging from the rest of this file.
+    Keyword arguments are passed through to rcParams, to change one setting for one script.
     """
     plt.rcParams.update({
         'font.family': 'serif', 'font.size': BASE, 'axes.labelsize': BASE, 'axes.titlesize': TITLE,
@@ -116,7 +113,7 @@ def setup(**overrides):
         'grid.color': GRID, 'grid.linewidth': 0.5,
         'lines.linewidth': 1.6, 'legend.frameon': False, 'savefig.bbox': 'tight',
         'figure.dpi': 150,
-        # LaTeX owns the fonts: rcfonts off, and the preamble mirrors what the papers load.
+        # LaTeX owns the fonts: rcfonts off, and the preamble mirrors what the document loads.
         'pgf.texsystem': TEXSYSTEM, 'pgf.rcfonts': False,
         'pgf.preamble': '\n'.join([r'\usepackage{amsmath}', r'\usepackage{amssymb}'])})
     if overrides:
@@ -132,9 +129,7 @@ def save(fig, name, outdir, png=False):
     `bbox_inches="tight"` is passed at the call site as well as through rcParams, because without
     it a long axis label or a two-line title is silently clipped at the figure boundary.
 
-    The paper uses the PDF. A PNG is written only when asked for, because PNG files are drafts and
-    are not published: they have carried generator provenance metadata in their headers, which PDFs
-    have not.
+    The document uses the PDF. A PNG is written only when asked for, as a draft.
     """
     os.makedirs(outdir, exist_ok=True)
     fig.savefig(os.path.join(outdir, name + '.pdf'), bbox_inches='tight')

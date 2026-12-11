@@ -73,7 +73,7 @@
 | `code/rediscycles/analysis.py` | 7512 |  | `37e6aaa7279eeb48dd2d00ad02fdd3d0618512f701cb5db73b99ac2f4b5cef25` |
 | `code/rediscycles/dynamics.py` | 7097 |  | `97cbe74fd9885f1cf097c22b5e9106e31dc447f9ac01585b4ef81ff7979d5a44` |
 | `code/rediscycles/model.py` | 22420 |  | `3474991984f50484cd092df20e79fdc9718f1c2cd52642d6a045c6c0081d9381` |
-| `code/rediscycles/style.py` | 8669 |  | `66a6f3662a09ff662fd9c32e3efcad5181f7b0a5753f69a6c7c0185685be44d8` |
+| `code/rediscycles/style.py` | 8419 |  | `ebad04ab12498ba340226f0778a6afb9d3aa7db7b16852218e577785a1a6be65` |
 | `code/requirements.txt` | 182 |  | `9add62b53b89f61a7e7c6c900d2580ba7597913dd88b77692814eafd120d1855` |
 | `code/runs/README.md` | 3542 |  | `e924d7ef68fa614444b06e5176c34dbfbd8cd30e955eda008ff8312c76e2b947` |
 | `code/runs/bias_labour/bound.py` | 2628 |  | `800c4d6e493e60bb078647289db3ec246df168c4e77af5565d2b510a7ee57160` |
